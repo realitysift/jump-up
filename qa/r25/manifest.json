@@ -1,0 +1,104 @@
+{
+  "game_branch": "qa/ju-day-r25-lesson",
+  "game_commit": "1b52879172673667524a1d7837c2fcf67e930ae6",
+  "parent": "39a8ef1386f617503afe39deb468f84f8ffff6d7",
+  "base_sha256": "4a5429e93a317a76657f5f7ad1ae4db2416953bffe2dcf5b2ceaa9687dc6f022",
+  "base_manifest_sha256": "a4b6a14684b10b5cd59531ee4e95733644dc71c0b44e77c4364330c45c27588e",
+  "chain": [
+    {
+      "path": "r13/R13.delta.bundle",
+      "sha256": "09f5ed0e65dd0b674e26061fa7e71978eedf0abbc5248d1011624903065ac672",
+      "game": "418a5f6f18e4a2e6aa141e3b47b779474a75f652",
+      "branch": "qa/ju-day-r13-district",
+      "bundle": "1040589bf1dcd1d1410311a47753f61900c8b17463ca391ffb231b7b2933fca8"
+    },
+    {
+      "path": "r14/R14.delta.bundle",
+      "sha256": "ae60fc9effda8e2f3529613b0be6ba8cb339119c5da43c024366d35013df92ab",
+      "game": "5f9d7909293120d44d0b1bf379d03aa4329fd562",
+      "branch": "qa/ju-day-r14-roam",
+      "bundle": "da489ebce227030ca87970783118d986393de0f96ee447cfd7ef0a6ee0c79a38"
+    },
+    {
+      "path": "r15/R15.delta.bundle",
+      "sha256": "b75bd11c6a5971f35a8c299600be2208aa7329b6c39f28a17f98c1e056c25c07",
+      "game": "d9ef811cb46e0abb34c0319e04c9dc33d24e3c9d",
+      "branch": "qa/ju-day-r15-career",
+      "bundle": "1d2910be73b7f6ab29bb95332612aa2a79f9eb94e7b1b62bed26002ae96aed2a"
+    },
+    {
+      "path": "r16/R16.delta.bundle",
+      "sha256": "691a68c2cf5b8c9e82a87306313f5e9ff6a743212879f50432ac86710abb0849",
+      "game": "33771b65c20c43e4bf59f4218c27ac5e1417dc6b",
+      "branch": "qa/ju-day-r16-lesson",
+      "bundle": "500e761fa78bd7938f6aca48d3d936980739aab0041b3a08f6cc79c7fd710366"
+    },
+    {
+      "path": "r17/R17.delta.bundle",
+      "sha256": "27930941982c1da7d6e71e96d228273c2e33a8d020601a2675af8d3d376bff3a",
+      "game": "ce29bda93f7821b75f4e68cefa00d1e0c6dc65ee",
+      "branch": "qa/ju-day-r17-hold",
+      "bundle": "047d6f4ccc7e8d6baa8f36db389d464617accad9df09e0a93123548329f0c300"
+    },
+    {
+      "path": "r18/R18.delta.bundle",
+      "sha256": "fd12b5b711b1c83a7cda1bf1134908024db22c0f0d114055824f0c1bcb543755",
+      "game": "0f1b56ae77645a22385bde64a0dc334128d6e1cf",
+      "branch": "qa/ju-day-r18-continuity",
+      "bundle": "552a51c09ed1abda853fe48bff949a3bad694acbbf2fb714276af300ca3a6a37"
+    },
+    {
+      "path": "r19/R19.delta.bundle",
+      "sha256": "7ae6605a7ff0985a6ed27aaf6f77d9511bbe0ab3a01d3bb3c557ae14e0ef9644",
+      "game": "d0732ab2d9199ecfce5df37b8cc35994f6f24e8c",
+      "branch": "qa/ju-day-r19-platter",
+      "bundle": "f2c84111303211659cd2f8865014efd9e2335ec48b87b9dfe38eb392ea4c1042"
+    },
+    {
+      "path": "r20/R20.delta.bundle",
+      "sha256": "1079448ed3f2c0845c58081b8fe169722b3413141beab1cf5ebee5191fb9f942",
+      "game": "dae829d28ef53b083eb86fd38470ae871b0d18ec",
+      "branch": "qa/ju-day-r20-cue",
+      "bundle": "3ba31ef336be41d6db1a33469a65af4dce86d5ef76775a52cb383ba9db947411"
+    },
+    {
+      "path": "r21/R21.delta.bundle",
+      "sha256": "b44c443c3971efa644ffdd387e0147d4d4bd12f4ba0bd3a9da6104d91d626c22",
+      "game": "eab9f5c5097221f8109c1409610e8b133df85378",
+      "branch": "qa/ju-day-r21-levels",
+      "bundle": "a10b83906b0302da0c3e7a0952330488081b6ef4008d944d9b4316a7843e9f8f"
+    },
+    {
+      "path": "r22/R22.delta.bundle",
+      "sha256": "161c25869a37ef248d8c65f7745025b3f276dceaffe4114bf1d293d7195d9cd1",
+      "game": "23417c2c912d51322469580bf1a20532fdb35f46",
+      "branch": "qa/ju-day-r22-room",
+      "bundle": "5df787af4d183e3927ffad3fd90d9a327577b6d4f40a170db5c67b59694edfce"
+    },
+    {
+      "path": "r23/R23.delta.bundle",
+      "sha256": "cf01924880e6a345a53915050594a28214323bc3115d46a843fde2dd45f7eaa4",
+      "game": "66a8bd79aa510d253662912be42ab244c74a5161",
+      "branch": "qa/ju-day-r23-scrub",
+      "bundle": "5a60acd7b6aefa56d71835b79bcbbabc63cd86f55d22e5384ff7104e61439d66"
+    },
+    {
+      "path": "r24/R24.delta.bundle",
+      "sha256": "95eccd76d5dfea6a257dc8b9c5df471c4bc723f1eda48172f02158d393de9dbb",
+      "game": "39a8ef1386f617503afe39deb468f84f8ffff6d7",
+      "branch": "qa/ju-day-r24-wave",
+      "bundle": "4dc12dff63e9927f376ff999c23bb0a0a619cd69779926dd662f40e1e081b234"
+    }
+  ],
+  "delta_sha256": "866905f708a8f44e8fb50f1c4d2adfb99ee02e2d9325e8a2e08a084fb14a7a43",
+  "bundle_sha256": "643e4d88c206a166efe81a01cecfd82e5caadb808d251794bbaea4645746d22e",
+  "html_sha256": "2a7de3a35cd1bb2e4156610ed8a1adc5a0934de5904c461ddc5b1ceb9df5784e",
+  "changed": {
+    "night/SESSION.md": "5354868585db9c5d03f39455a9e2ef1a8f0815dcbb5003c288dd51cab6a8cbff",
+    "night/lesson.js": "1af4b684da52869c1e6605eb828f8af4b525d7635fbe30a380c50ed74ce00f51",
+    "qa-r24/browser.cjs": "5769644b79d88cb489218616059f5e7789d18d6c74edc601c6bf7bccfa4d5b21",
+    "qa-r25/browser.cjs": "7afe5d0f7b5f29857c8df65ab93e6e9e3e0322c2cbea2c8ebadf7130e8873de6",
+    "qa-r25/route.js": "42f2c513a22b706a257a8dc1ea68d708d0eb0357633b617180f8a2fe08c2b35d",
+    "qa-r25/route.py": "2babb8a823a87b2cefedc8e9b8b2a738bc751f3ebeffa3ac6741bcdaaf75de20"
+  }
+}
