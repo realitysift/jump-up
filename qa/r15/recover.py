@@ -1,0 +1,108 @@
+"""Reassemble and verify the complete R15 bundle, then test a fresh checkout."""
+import argparse, hashlib, json, os, struct, subprocess, sys, tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PIN = json.loads((HERE/'manifest.json').read_text())
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+def assemble(base, delta, head, branch):
+    # Both Git pack v2 streams keep their internal offsets. The incremental
+    # pack references objects in the pinned base by ID. Git checks all objects.
+    def records(bundle):
+        pack = bundle.split(b'\n\n',1)[1]
+        check(pack[:8] == b'PACK\0\0\0\2', 'unexpected pack format')
+        return int.from_bytes(pack[8:12], 'big'), pack[12:-20]
+    n, first = records(base)
+    m, second = records(delta)
+    data = struct.pack('>4sII', b'PACK',2,n+m)+first+second
+    header = f'# v2 git bundle\n{head} refs/heads/{branch}\n\n'.encode('ascii')
+    return header + data + hashlib.sha1(data).digest()
+
+def main(args):
+    dest = args.dest.resolve()
+    check(not dest.exists(), 'destination already exists')
+    old = (HERE.parent/'r12/manifest.json').read_bytes()
+    check(sha(old)==PIN['base_manifest_sha256'],'wrong base manifest')
+    mirror = json.loads(old)['mirror']
+    delta = (HERE/'R15.delta.bundle').read_bytes()
+    check(sha(delta)==PIN['delta_sha256'],'wrong delta')
+    with tempfile.TemporaryDirectory(dir=dest.parent) as work:
+        root = Path(work)
+        env = {k:v for k,v in os.environ.items() if k in
+               ['PATH','LANG','LC_ALL','SSL_CERT_FILE','SSL_CERT_DIR','HTTPS_PROXY','https_proxy','NO_PROXY','no_proxy']}
+        env.update(HOME=work, GIT_CONFIG_NOSYSTEM='1', GIT_CONFIG_GLOBAL=os.devnull,
+                   GIT_TERMINAL_PROMPT='0', GIT_ALLOW_PROTOCOL='https:file')
+        def run(*cmd, cwd=root, binary=False):
+            result = subprocess.run(cmd, cwd=cwd, env=env, stdout=subprocess.PIPE, timeout=150, check=True)
+            return result.stdout if binary else result.stdout.decode().strip()
+        def git(*cmd, **kw):
+            return run('git','-c','credential.helper=',*cmd,**kw)
+        git('init','-q')
+        if not args.parts:
+            git('fetch','--quiet','--no-tags','--depth=1',mirror['url'],'refs/heads/'+mirror['branch'])
+            check(git('rev-parse','FETCH_HEAD')==mirror['commit'],'unexpected remote head')
+        base = bytearray()
+        for i,digest in enumerate(mirror['parts']):
+            name=f'chunk{i:02d}'
+            data=(args.parts/name).read_bytes() if args.parts else git('show',mirror['commit']+':Jump-Up/R12/'+name,binary=True)
+            check(sha(data)==digest,'wrong '+name)
+            base.extend(data)
+        check(sha(base)==PIN['base_sha256'],'base mismatch')
+        parent=bytes(base)
+        for item in PIN['chain']:
+            increment=(HERE.parent/item['path']).read_bytes()
+            check(sha(increment)==item['sha256'],'increment mismatch')
+            parent=assemble(parent,increment,item['game'],item['branch'])
+            check(sha(parent)==item['bundle'],'parent bundle mismatch')
+        full = assemble(parent,delta,PIN['game_commit'],PIN['game_branch'])
+        check(sha(full)==PIN['bundle_sha256'],'full bundle mismatch')
+        bundle = root/'R15.bundle'
+        bundle.write_bytes(full)
+        git('bundle','verify',str(bundle))
+        clone=root/'review'
+        git('clone','-q','-b',PIN['game_branch'],str(bundle),str(clone))
+        git('remote','remove','origin',cwd=clone)
+        git('fsck','--full',cwd=clone)
+        identity=git('log','-1','--format=%H %P',cwd=clone)
+        check(identity==PIN['game_commit']+' '+PIN['parent'],'wrong game or parent')
+        changes=git('diff','--name-only','HEAD^','HEAD',cwd=clone).splitlines()
+        check(sorted(changes)==sorted(PIN['changed']),'unexpected scope')
+        for name,digest in PIN['changed'].items():
+            check(sha((clone/name).read_bytes())==digest,'source mismatch '+name)
+            if name!='night/SESSION.md':
+                check(sha((HERE/'source'/name).read_bytes())==digest,'review mismatch '+name)
+        run(sys.executable,'-B','night/build.py',cwd=clone)
+        html=sha((clone/'JumpUp-CPU19.html').read_bytes())
+        check(html==PIN['html_sha256'],'rebuild mismatch')
+        smoke=run(sys.executable,'-B','qa-r13/test.py','JumpUp-CPU19.html',cwd=clone)
+        checks=json.loads(smoke.split(' ',2)[2])
+        check(checks['checks']==60 and not checks['failures'],'district failed')
+        visit=json.loads(run(sys.executable,'-B','qa-r14/visit.py','JumpUp-CPU19.html',cwd=clone))
+        check(visit['html']==html and visit['results']==dict(runs=96,protected=96,questLost=0,positionLost=0,extra=126),'visit failed')
+        career=json.loads(run(sys.executable,'-B','qa-r15/check.py','JumpUp-CPU19.html',cwd=clone))
+        check(career['html']==html and career['results']==dict(rollback=0,double=0,lost=0,staleSlot=0,checks=284),'career failed')
+        history=json.loads(run(sys.executable,'-B','qa-r15/history.py','JumpUp-CPU19.html',cwd=clone))
+        check(history['extra']==132,'stale reset failed')
+        lines=run('node','night/stage2_m2.cjs',cwd=clone).splitlines()
+        check(all(v+' 139 meter-gap' in lines for v in ('live','duel')),'missing smoke result')
+        check(not git('status','--porcelain','--untracked-files=no',cwd=clone),'source modified')
+        bundle.rename(clone/'R15.bundle')
+        check(not dest.exists(),'destination changed')
+        clone.rename(dest)
+        print(json.dumps(dict(transport='supplied parts' if args.parts else 'credential-disabled HTTPS',
+              mirror=mirror['commit'],game=identity.split()[0],parent=identity.split()[1],
+              delta=sha(delta),bundle=sha(full),html=html,district=checks,visit=visit['results'],career=career['results'],history=history,
+              stage2_m2='live and duel 139 meter-gap',exit_code=0,verdict='SMOKE_ONLY')))
+if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('dest',type=Path,help='New folder under an existing directory')
+    parser.add_argument('--parts',type=Path,help='Offline mirror folder containing chunk00 through chunk30')
+    try:
+        main(parser.parse_args())
+    except (OSError, ValueError, subprocess.SubprocessError) as exc:
+        sys.exit('BLOCKED: '+str(exc))

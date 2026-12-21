@@ -1,0 +1,37 @@
+{
+  "game_branch": "qa/ju-day-r15-career",
+  "game_commit": "d9ef811cb46e0abb34c0319e04c9dc33d24e3c9d",
+  "parent": "5f9d7909293120d44d0b1bf379d03aa4329fd562",
+  "base_sha256": "4a5429e93a317a76657f5f7ad1ae4db2416953bffe2dcf5b2ceaa9687dc6f022",
+  "base_manifest_sha256": "a4b6a14684b10b5cd59531ee4e95733644dc71c0b44e77c4364330c45c27588e",
+  "chain": [
+    {
+      "path": "r13/R13.delta.bundle",
+      "sha256": "09f5ed0e65dd0b674e26061fa7e71978eedf0abbc5248d1011624903065ac672",
+      "game": "418a5f6f18e4a2e6aa141e3b47b779474a75f652",
+      "branch": "qa/ju-day-r13-district",
+      "bundle": "1040589bf1dcd1d1410311a47753f61900c8b17463ca391ffb231b7b2933fca8"
+    },
+    {
+      "path": "r14/R14.delta.bundle",
+      "sha256": "ae60fc9effda8e2f3529613b0be6ba8cb339119c5da43c024366d35013df92ab",
+      "game": "5f9d7909293120d44d0b1bf379d03aa4329fd562",
+      "branch": "qa/ju-day-r14-roam",
+      "bundle": "da489ebce227030ca87970783118d986393de0f96ee447cfd7ef0a6ee0c79a38"
+    }
+  ],
+  "delta_sha256": "b75bd11c6a5971f35a8c299600be2208aa7329b6c39f28a17f98c1e056c25c07",
+  "bundle_sha256": "1d2910be73b7f6ab29bb95332612aa2a79f9eb94e7b1b62bed26002ae96aed2a",
+  "html_sha256": "1ae935487e6a3d5302d7b1fa1112b4ecf95edcb2a17b34797bfae78ccbb5ec4c",
+  "changed": {
+    "night/SESSION.md": "4677bf4552824dcc0b578dba6c3a4b819df98bdb9645d8b28841761d09887d78",
+    "night/collection.js": "638b9030a4889ff2013e7679bd304bef3581aff72bddd5922de891ec23001353",
+    "night/district.js": "423081298d7eae83eab1c36990715715497d29945f6b5328d6cf7d87edadfec3",
+    "night/story.js": "2ed6cfc08b5be7b9fe62d60fd26ddd5cd0e48b0d35d4c5e284e1fd14bd556139",
+    "qa-r15/cases.js": "3bcdd9dda8171d49afbdb908180bd462cb312c95cb29556261cba926fb1c6db7",
+    "qa-r15/check.py": "93db484674f03f67cd1bfc2f2d6c95401373fd0912505545e89de83c73974687",
+    "qa-r15/history.js": "29af448e9ee1c07afcfb8231900520eabf535a7234156ddbac5ffae30462f781",
+    "qa-r15/history.py": "cd80a3006c0fce1528a18f5abc2d46aa1523d30d26836baccc18c770af7c29d5",
+    "qa-r15/locks.cjs": "04794ef971db702bb99eaf4acff79f28748cc3482aa1ca291f4f78f0a43740c4"
+  }
+}

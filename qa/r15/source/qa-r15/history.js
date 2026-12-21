@@ -1,0 +1,8 @@
+  const separate=tab(),oldPage=open(d,separate)
+  oldPage.ask()
+  const newer=open(d,separate);newer.stop(5)
+  const bytes=separate.data.get(slot(dj))
+  oldPage.confirm()
+  check(bytes&&separate.data.get(slot(dj))===bytes&&oldPage.notice().includes('SAVE OFF'),'stale reset after prompt')
+  oldPage.restart(true)
+  check(separate.data.get(slot(dj))===bytes,'repeated stale reset')
