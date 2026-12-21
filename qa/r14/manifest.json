@@ -1,0 +1,18 @@
+{
+  "game_branch": "qa/ju-day-r14-roam",
+  "game_commit": "5f9d7909293120d44d0b1bf379d03aa4329fd562",
+  "parent": "418a5f6f18e4a2e6aa141e3b47b779474a75f652",
+  "base_sha256": "4a5429e93a317a76657f5f7ad1ae4db2416953bffe2dcf5b2ceaa9687dc6f022",
+  "base_manifest_sha256": "a4b6a14684b10b5cd59531ee4e95733644dc71c0b44e77c4364330c45c27588e",
+  "previous_delta_sha256": "09f5ed0e65dd0b674e26061fa7e71978eedf0abbc5248d1011624903065ac672",
+  "parent_bundle_sha256": "1040589bf1dcd1d1410311a47753f61900c8b17463ca391ffb231b7b2933fca8",
+  "delta_sha256": "ae60fc9effda8e2f3529613b0be6ba8cb339119c5da43c024366d35013df92ab",
+  "bundle_sha256": "da489ebce227030ca87970783118d986393de0f96ee447cfd7ef0a6ee0c79a38",
+  "html_sha256": "d0fe779fea9acecbf193e1a50b62f39a1787460ddd3c580bd6b001b0c853adf2",
+  "changed": {
+    "night/SESSION.md": "5a62d05a5593eae6ec54cc42bdd8e451531e4790d3e2f81c282513f02ca37917",
+    "night/district.js": "41f79e0bd6e985f6f6e3ed0abaf62772aa17b9c860f0049f6afdfc9087c3e60a",
+    "qa-r14/cases.js": "bbce7f0da833cc39c55df15000ecbb9c68612e843441a5122cc9f718f1c30524",
+    "qa-r14/visit.py": "0fe95efdd978163619dc2493ffcf61e344feaff336c78284fe11c6bc6b9e0e6b"
+  }
+}
