@@ -1,0 +1,53 @@
+{
+  "game_branch": "qa/ju-day-r18-continuity",
+  "game_commit": "0f1b56ae77645a22385bde64a0dc334128d6e1cf",
+  "parent": "ce29bda93f7821b75f4e68cefa00d1e0c6dc65ee",
+  "base_sha256": "4a5429e93a317a76657f5f7ad1ae4db2416953bffe2dcf5b2ceaa9687dc6f022",
+  "base_manifest_sha256": "a4b6a14684b10b5cd59531ee4e95733644dc71c0b44e77c4364330c45c27588e",
+  "chain": [
+    {
+      "path": "r13/R13.delta.bundle",
+      "sha256": "09f5ed0e65dd0b674e26061fa7e71978eedf0abbc5248d1011624903065ac672",
+      "game": "418a5f6f18e4a2e6aa141e3b47b779474a75f652",
+      "branch": "qa/ju-day-r13-district",
+      "bundle": "1040589bf1dcd1d1410311a47753f61900c8b17463ca391ffb231b7b2933fca8"
+    },
+    {
+      "path": "r14/R14.delta.bundle",
+      "sha256": "ae60fc9effda8e2f3529613b0be6ba8cb339119c5da43c024366d35013df92ab",
+      "game": "5f9d7909293120d44d0b1bf379d03aa4329fd562",
+      "branch": "qa/ju-day-r14-roam",
+      "bundle": "da489ebce227030ca87970783118d986393de0f96ee447cfd7ef0a6ee0c79a38"
+    },
+    {
+      "path": "r15/R15.delta.bundle",
+      "sha256": "b75bd11c6a5971f35a8c299600be2208aa7329b6c39f28a17f98c1e056c25c07",
+      "game": "d9ef811cb46e0abb34c0319e04c9dc33d24e3c9d",
+      "branch": "qa/ju-day-r15-career",
+      "bundle": "1d2910be73b7f6ab29bb95332612aa2a79f9eb94e7b1b62bed26002ae96aed2a"
+    },
+    {
+      "path": "r16/R16.delta.bundle",
+      "sha256": "691a68c2cf5b8c9e82a87306313f5e9ff6a743212879f50432ac86710abb0849",
+      "game": "33771b65c20c43e4bf59f4218c27ac5e1417dc6b",
+      "branch": "qa/ju-day-r16-lesson",
+      "bundle": "500e761fa78bd7938f6aca48d3d936980739aab0041b3a08f6cc79c7fd710366"
+    },
+    {
+      "path": "r17/R17.delta.bundle",
+      "sha256": "27930941982c1da7d6e71e96d228273c2e33a8d020601a2675af8d3d376bff3a",
+      "game": "ce29bda93f7821b75f4e68cefa00d1e0c6dc65ee",
+      "branch": "qa/ju-day-r17-hold",
+      "bundle": "047d6f4ccc7e8d6baa8f36db389d464617accad9df09e0a93123548329f0c300"
+    }
+  ],
+  "delta_sha256": "fd12b5b711b1c83a7cda1bf1134908024db22c0f0d114055824f0c1bcb543755",
+  "bundle_sha256": "552a51c09ed1abda853fe48bff949a3bad694acbbf2fb714276af300ca3a6a37",
+  "html_sha256": "a2da4a896ab3b3dac648b9cc69231233ff2a7e9b60d7d45062c0ab0cc2329958",
+  "changed": {
+    "night/SESSION.md": "693cf5b4ee3e8a04f571b7b48268be555ae48d03232179c6300a2f19a0454c4a",
+    "night/lesson.js": "7c22d00cabf594de1f72237867ae4056a9da96a6f773cb5612f6024ac611a910",
+    "qa-r18/continuity.py": "dcbc817a3a590836cbad5a953c225d7e0c573c17e8c426a7f790112d35281a22",
+    "qa-r18/events.js": "b17d06429855ffd9de6f28d995f729e59e50b461ef351076b0eeb333dbc66897"
+  }
+}
