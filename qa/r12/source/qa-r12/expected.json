@@ -1,0 +1,402 @@
+{
+  "original": {
+    "input": {
+      "dials": 6,
+      "foreignLoss": 4,
+      "lifecycleChecks": 276,
+      "lifecycleFailures": [
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "stale move pointerup",
+        "reacquire pointerup",
+        "late loss pointerup",
+        "stale move pointercancel",
+        "reacquire pointercancel",
+        "late loss pointercancel",
+        "capture error",
+        "secondary button",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "stale move pointerup",
+        "reacquire pointerup",
+        "late loss pointerup",
+        "stale move pointercancel",
+        "reacquire pointercancel",
+        "late loss pointercancel",
+        "capture error",
+        "secondary button",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "cleanup pointerup",
+        "stale move pointerup",
+        "late loss pointerup",
+        "cleanup pointercancel",
+        "stale move pointercancel",
+        "late loss pointercancel",
+        "foreign lostpointercapture",
+        "cleanup lostpointercapture",
+        "late loss lostpointercapture",
+        "capture error",
+        "secondary button",
+        "capture still active",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "cleanup pointerup",
+        "stale move pointerup",
+        "late loss pointerup",
+        "cleanup pointercancel",
+        "stale move pointercancel",
+        "late loss pointercancel",
+        "foreign lostpointercapture",
+        "cleanup lostpointercapture",
+        "late loss lostpointercapture",
+        "capture error",
+        "secondary button",
+        "capture still active",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "stale move pointerup",
+        "reacquire pointerup",
+        "late loss pointerup",
+        "stale move pointercancel",
+        "reacquire pointercancel",
+        "late loss pointercancel",
+        "capture error",
+        "secondary button",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "stale move pointerup",
+        "reacquire pointerup",
+        "late loss pointerup",
+        "stale move pointercancel",
+        "reacquire pointercancel",
+        "late loss pointercancel",
+        "capture error",
+        "secondary button",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "cleanup pointerup",
+        "stale move pointerup",
+        "late loss pointerup",
+        "cleanup pointercancel",
+        "stale move pointercancel",
+        "late loss pointercancel",
+        "foreign lostpointercapture",
+        "cleanup lostpointercapture",
+        "late loss lostpointercapture",
+        "capture error",
+        "secondary button",
+        "capture still active",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "first still owns after ignored gesture",
+        "cleanup pointerup",
+        "stale move pointerup",
+        "late loss pointerup",
+        "cleanup pointercancel",
+        "stale move pointercancel",
+        "late loss pointercancel",
+        "foreign lostpointercapture",
+        "cleanup lostpointercapture",
+        "late loss lostpointercapture",
+        "capture error",
+        "secondary button",
+        "capture still active"
+      ],
+      "matrix": {
+        "firstMagnitude": 48,
+        "firstReversed": 32,
+        "firstWrong": 96,
+        "firstZero": 16,
+        "foreignTests": 112,
+        "ownerTests": 112,
+        "secondInterfered": 112
+      },
+      "street": {
+        "checks": 13,
+        "failures": [
+          "foreign pointercancel",
+          "tap cancelled during route",
+          "stale move or tap after resize",
+          "capture error",
+          "recovery throw",
+          "recovery ignored"
+        ],
+        "foreign": 0,
+        "hidden": true,
+        "normal": 34.462183,
+        "rotated": 38.170125,
+        "routeLost": 1,
+        "routes": 147,
+        "taps": 14
+      },
+      "stress": {
+        "cancels": 695,
+        "checks": 24576,
+        "disagreements": 15216,
+        "dual": 6002,
+        "losses": 689,
+        "otherMoves": 3050,
+        "ownerMoves": 2030,
+        "releases": 1796,
+        "steps": 12288,
+        "timeouts": 325
+      }
+    },
+    "mixer": {
+      "examples": {
+        "blur": [
+          50,
+          100
+        ],
+        "early": [
+          50,
+          100
+        ],
+        "hide": [
+          50,
+          100
+        ],
+        "lost": [
+          50,
+          100
+        ],
+        "pagehide": [
+          50,
+          100
+        ],
+        "resize": [
+          50,
+          100
+        ],
+        "retire": [
+          50,
+          100
+        ],
+        "rotate": [
+          50,
+          100
+        ],
+        "switch": [
+          50,
+          100
+        ]
+      },
+      "faults": {
+        "blur": 14,
+        "cleanup": 0,
+        "early": 14,
+        "exceptions": 14,
+        "hide": 14,
+        "invalidParameter": 14,
+        "leakedAfterFailure": 0,
+        "lost": 14,
+        "lostAfterReuse": 42,
+        "nextGestureBlocked": 42,
+        "nonFiniteAfterReuse": 14,
+        "notReleased": 98,
+        "pagehide": 14,
+        "resize": 14,
+        "retire": 14,
+        "rotate": 14,
+        "switch": 14,
+        "unresponsive": 28
+      },
+      "normal": {
+        "cases": 168,
+        "sha256": "308dd15efee434e62c8c3a596e7859f291840d4172552fbe81368d15ea53df01"
+      },
+      "pairs": {
+        "cases": 25,
+        "sha256": "8cd18cea1b0f88f46ab9af538fdfdc44a9241f8024557b5021271126ee127f57"
+      }
+    }
+  },
+  "isolated": {
+    "input": {
+      "dials": 6,
+      "foreignLoss": 0,
+      "lifecycleChecks": 276,
+      "lifecycleFailures": [],
+      "matrix": {
+        "firstMagnitude": 0,
+        "firstReversed": 0,
+        "firstWrong": 0,
+        "firstZero": 0,
+        "foreignTests": 112,
+        "ownerTests": 112,
+        "secondInterfered": 0
+      },
+      "street": {
+        "checks": 13,
+        "failures": [],
+        "foreign": 34.462183,
+        "hidden": true,
+        "normal": 34.462183,
+        "rotated": 0,
+        "routeLost": 0,
+        "routes": 147,
+        "taps": 14
+      },
+      "stress": {
+        "cancels": 695,
+        "checks": 24576,
+        "disagreements": 0,
+        "dual": 6002,
+        "losses": 689,
+        "otherMoves": 3050,
+        "ownerMoves": 2030,
+        "releases": 1796,
+        "steps": 12288,
+        "timeouts": 172
+      }
+    },
+    "mixer": {
+      "examples": {
+        "blur": [
+          50,
+          50
+        ],
+        "early": [
+          50,
+          50
+        ],
+        "hide": [
+          50,
+          50
+        ],
+        "lost": [
+          50,
+          50
+        ],
+        "pagehide": [
+          50,
+          50
+        ],
+        "resize": [
+          50,
+          50
+        ],
+        "retire": [
+          50,
+          50
+        ],
+        "rotate": [
+          50,
+          50
+        ],
+        "switch": [
+          50,
+          50
+        ]
+      },
+      "faults": {
+        "blur": 0,
+        "cleanup": 0,
+        "early": 0,
+        "exceptions": 0,
+        "hide": 0,
+        "invalidParameter": 0,
+        "leakedAfterFailure": 0,
+        "lost": 0,
+        "lostAfterReuse": 0,
+        "nextGestureBlocked": 0,
+        "nonFiniteAfterReuse": 0,
+        "notReleased": 0,
+        "pagehide": 0,
+        "resize": 0,
+        "retire": 0,
+        "rotate": 0,
+        "switch": 0,
+        "unresponsive": 0
+      },
+      "normal": {
+        "cases": 168,
+        "sha256": "308dd15efee434e62c8c3a596e7859f291840d4172552fbe81368d15ea53df01"
+      },
+      "pairs": {
+        "cases": 25,
+        "sha256": "8cd18cea1b0f88f46ab9af538fdfdc44a9241f8024557b5021271126ee127f57"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+.windowPin i{font-weight:bold;color:var(--ice);border-color:var(--ice)}
+.windowPin b{color:var(--ice);bottom:auto;top:88%;font-size:clamp(9px,2.45cqh,15px)}
+.sampler{position:absolute;inset:0;background:linear-gradient(172deg,#060f22cf,#09162880 29%,#071221f5 56%,#050d16);padding:4cqh 6cqw;display:grid;grid-template-rows:19cqh 1fr 15cqh;gap:2cqh;pointer-events:auto}
+.sampler header,.sampler footer{display:flex;align-items:center;justify-content:space-between;gap:2cqw}
+.sampler header p{max-width:48cqw;text-shadow:0 1px 4px #000;font-weight:500;font-size:clamp(12px,3.7cqh,26px)}
+.sampler h2{font-style:italic;text-transform:uppercase;font-size:min(7.5cqw,10cqh);letter-spacing:-.06em;line-height:1.14}
+.sampler .kicker{color:var(--ice)}
+.sampler footer{justify-content:flex-end}
+.sampler footer button{min-width:15cqw;min-height:max(42px,12cqh)}
+.sampler footer .primary:disabled{opacity:.45}
+.pads{display:grid;grid-template-columns:11cqw repeat(8,1fr);grid-template-rows:5cqh repeat(3,1fr);gap:1.4cqh .85cqw;align-items:stretch}
+.pads span,.pads small{font:800 clamp(11px,3.65cqh,24px) monospace;align-self:center;text-transform:uppercase;letter-spacing:.06em}
+.pads span{text-align:center}
+.pads span:nth-of-type(even){color:#a1baca}
+.pads span.pulse{color:var(--lime)}
+.pad{--tone:#8ae9fa;position:relative;min-height:0;padding:0;background:linear-gradient(0deg,#122537,#213346);border-radius:1.8cqh;border-color:#839fb740;box-shadow:inset 0 -4px #030b172f}
+.pad:nth-of-type(even){background:#172638}
+.pad.group1{--tone:#ffb060}
+.pad.group2{--tone:#c5fc84}
+.pad[aria-pressed=true]{background:var(--tone);border-color:#ffffff70}
+.pad i{display:block;margin:auto;height:4px;width:24%;background:#7796ab60;border-radius:4px}
+.pad[aria-pressed=true] i{background:#0009;width:2.7cqh;height:2.7cqh;border-radius:50%}
+.pad.pulse{outline:2px solid #efffff;outline-offset:-2px}
+#stage:has(.sampler) .devKey{padding:0 6px}
+#room[data-place="0"]:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 13% 28% at 6% 55%,#ff993b35,transparent),radial-gradient(ellipse 15% 19% at 79% 14%,#ffb4422e,transparent);animation:filament 5.7s ease-in-out infinite alternate;pointer-events:none}
+@keyframes filament{from{opacity:.46}to{opacity:1}}

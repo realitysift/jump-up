@@ -1,0 +1,27 @@
+#pilot{position:fixed;top:1dvh;left:45px;height:9dvh;padding:0 6px;min-width:37px;font:bold 11px system-ui;color:#cfff89;border:1px solid #85bf54;z-index:14;background:#14251e}
+#transport,#tray14{position:fixed;z-index:16;top:11dvh;left:2vw;max-width:96vw;padding:9px;display:flex;flex-wrap:wrap;gap:6px;border:1px solid #587372;border-radius:12px;background:#0a1322f7;box-shadow:0 8px 40px #0009}
+#transport[hidden],#tray14[hidden]{display:none}
+#tray14{top:12dvh;max-width:45vw;max-height:80dvh;overflow:auto}
+#tray14 button{width:100%;font-size:clamp(10px,3.2dvh,15px)}
+#transport button{font-size:12px;min-height:36px}
+#pilot{left:auto;right:1vw}#full{visibility:hidden}header{padding-right:8vw}
+body:has(#transport:not([hidden])) #transport{max-height:75dvh;overflow:auto}
+body.frozen14 main,body.frozen14 footer,body.frozen14 #sheet,body.frozen14 #tray14{pointer-events:none;opacity:.65}
+#tray14 details{font:500 clamp(11px,3.2dvh,15px)/1.4 system-ui;color:#b1c2dd;width:100%;padding:0 6px}
+#tray14 summary{cursor:pointer;color:#a9e8ff;padding:3px 0}
+#tray14 button:disabled{opacity:.57}
+#tray14 button.next14{background:#caff90;color:#0b1c16}
+#start18{position:fixed;inset:0;display:grid;align-content:center;justify-items:center;gap:4dvh;z-index:24;background:radial-gradient(ellipse at 70% 8%,#402150b0,transparent 65%),linear-gradient(125deg,#061721fa,#101320ef);font-family:system-ui;color:white}
+#start18 small{letter-spacing:2px;font:bold clamp(11px,3.3dvh,17px) system-ui;color:#95ebff}
+#start18 select{margin-left:16px;background:#1a2539;color:white;font:600 14px system-ui;padding:8px;border:1px solid #627189;border-radius:7px}
+#start18 h1{font:900 clamp(34px,12dvh,62px)/1 system-ui;letter-spacing:-.05em;margin:0}
+#start18 nav{display:flex;gap:2vw}
+#start18 button{height:max(46px,15dvh);min-width:28vw;padding:0 3vw;font:bold clamp(14px,4.4dvh,22px) system-ui;border:1px solid #68dbff;color:#aff2ff;background:#142533;border-radius:10px}
+#start18 button+button{color:#142014;background:#caff90;border-color:#caff90}
+body:has(#start18) #pause{z-index:26}
+#pilot[hidden]{display:none}
+.cpu18 main,.cpu18 footer{pointer-events:none}
+
+#start18[data-ready] p{margin:0;text-align:center;font:500 clamp(14px,4.2dvh,20px)/1.25 system-ui;max-width:88vw}
+#start18[data-ready] p:first-of-type{color:#95ebff;font-weight:700}
+#start18[data-ready] button{background:#caff90;color:#142014;border-color:#caff90}

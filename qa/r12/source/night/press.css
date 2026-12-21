@@ -1,0 +1,44 @@
+.sleevePin i{font-size:1.2em;border-color:#ffc893;color:#ffc893}
+.sleevePin b{color:#ffca90}
+.sleeve{--press:#ffb571;position:absolute;inset:0;pointer-events:auto;display:flex;align-items:center;background:linear-gradient(110deg,#13171269 4%,#0e1520ea 48%,#080e19);overflow:hidden}
+.sleeve.side1{--press:var(--ice)}
+.disc{position:absolute;left:22%;top:49%;translate:-50% -50%;width:min(46cqw,88cqh);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 2px #121116,0 1px 0 3px #ffffff42,4px 13px 38px #000a;background:radial-gradient(circle,transparent 40%,#0006 40.1% 41%,transparent 41.1% 53%,#02051280 53.2% 54%,transparent 54.3% 65%,#020814 65.2% 66%,transparent 66.2%),repeating-radial-gradient(circle,#ffffff10 0 1px,#05070e33 1px 3px),conic-gradient(from 15deg,#030711,#20212d 12%,#696a70 16%,#101728 22%,#060915 29%,#252632 39%,#070910 50%,#1c2235 63%,#555568 66%,#1a1924 72%,#040612 78%,#0a1017 92%,#030711)}
+.label{position:absolute;inset:27%;border-radius:50%;display:grid;place-items:center;align-content:center;gap:1.1cqh;rotate:-14deg;background:repeating-linear-gradient(82deg,#fff1 0 1px,transparent 1px 4px),var(--press);color:#191623;box-shadow:inset 0 0 0 3px #0002,0 0 0 4px #060814}
+.label:after{position:absolute;content:'';width:7%;aspect-ratio:1;border-radius:50%;background:#101119;box-shadow:0 1px 2px #fff8}
+.label small,.label em{font:900 min(1.54cqw,3cqh) monospace;letter-spacing:-.04em}
+.label em{font-style:italic}
+.label b{font:italic 1000 min(3.65cqw,6.45cqh) Arial;text-transform:uppercase;letter-spacing:-.075em;line-height:.94;margin-bottom:min(3.9cqw,7.55cqh);transform:scaleX(.89)}
+.spin .label{animation:rotateLabel 1.8s linear infinite}
+@keyframes rotateLabel{to{rotate:346deg}}
+.sleeve article{position:absolute;left:50%;right:4%;top:19%;display:grid;gap:1.8cqh}
+.sleeve .kicker,.sleeve strong,.decision{color:var(--press)}
+.sleeve h2{font-size:min(7cqw,11cqh);line-height:.98;font-style:italic;letter-spacing:-.06em}
+.sleeve strong{font:700 clamp(12px,3.8cqh,24px) monospace}
+.sleeve p{max-width:34em;line-height:1.28}
+.sleeve .row{margin-top:2cqh;flex-wrap:nowrap;gap:1cqw}
+.sleeve .row button{padding:0 1.45cqw;min-width:10cqw}
+.decision{font:700 clamp(10px,3cqh,19px) monospace}
+.take.memory{background:linear-gradient(#100c1599,#ffd38311 62%,#010614a8)}
+.memory .performer{filter:brightness(.76) sepia(.12)}
+.memory .speaking{filter:drop-shadow(0 0 12px #ffaf5450)}
+.memory .slate{color:#ffcc9a;background:#100d1adb;padding:1cqh 1cqw;top:3cqh;border-radius:5px}
+.memory.wide .performer{scale:.98;top:14%}
+.memory.near .speaking,.memory.reverseShot .speaking{scale:1.41;top:14%;left:34%}
+.memory.near .flipped{left:92%}
+.memory.reverseShot .speaking{left:66%}
+.memory.reverseShot .performer:first-child{left:8%}
+.memory:not(.wide) .performer:not(.speaking){filter:brightness(.4);scale:1.26}
+#stage:has(.memory) #room .person{visibility:hidden}
+@container(max-aspect-ratio:8/5){.sleeve article{top:17%}.sleeve p{font-size:2.3cqw}.sleeve .row button{font-size:2cqw}.sleeve .kicker{letter-spacing:.04em}}
+.printShot{position:absolute;inset:0;pointer-events:auto;background:linear-gradient(90deg,#1f0a0d73,#091120f7 59%);display:flex;align-items:center;justify-content:space-evenly}
+.printShot figure{margin:0;padding:2.4cqh;background:#f0e6cf;color:#281d20;rotate:-7deg;width:min(42cqw,76cqh);box-shadow:0 12px 27px 3px #02071190;animation:enter .34s ease-out}
+.instant{position:relative;overflow:hidden;aspect-ratio:1.17;background:repeating-linear-gradient(90deg,#7d432c 0 3%,#542921 4% 6%),#442638;filter:sepia(.36) saturate(.82);container-type:inline-size}
+.instant:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 28%,#fff4b82a,transparent 40%,#1e05054d),repeating-linear-gradient(#fff1 0 1px,transparent 1px 3px)}
+.instant .art{--slot:0%;top:5%;left:-12%;width:70%;height:218%;rotate:4deg}
+.instant .art:nth-child(2){--slot:33.3333%;transform:scaleX(-1);left:37%;rotate:-6deg;top:11%}
+.whiteLabel{position:absolute;bottom:-31%;left:15%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ebdbb3 29%,#18151e 29.5%,transparent 30%),repeating-radial-gradient(#030508 0 2px,#211e21 2px 3px);display:grid;place-items:center;font:bold italic 14cqw Georgia}
+.printShot figcaption{text-align:center;font:italic bold min(2.2cqw,4cqh) monospace;padding:2.7cqh 0 1cqh;letter-spacing:.05em}
+.printShot article{width:43%;display:grid;gap:3cqh}
+.printShot button{padding:0 1.42cqw}
+.printShot .row{gap:1.2cqw}
+@container(max-aspect-ratio:8/5){.printShot button{font-size:2.35cqw}}
