@@ -1,0 +1,16 @@
+{
+  "game_branch": "qa/ju-day-r13-district",
+  "game_commit": "418a5f6f18e4a2e6aa141e3b47b779474a75f652",
+  "parent": "4403870be4031e55870341a79d887663c957ba69",
+  "base_sha256": "4a5429e93a317a76657f5f7ad1ae4db2416953bffe2dcf5b2ceaa9687dc6f022",
+  "base_manifest_sha256": "a4b6a14684b10b5cd59531ee4e95733644dc71c0b44e77c4364330c45c27588e",
+  "delta_sha256": "09f5ed0e65dd0b674e26061fa7e71978eedf0abbc5248d1011624903065ac672",
+  "bundle_sha256": "1040589bf1dcd1d1410311a47753f61900c8b17463ca391ffb231b7b2933fca8",
+  "html_sha256": "90a91e4116fc078b30c19fc5cea2b33eb9404462697ec1f65080fe4b9ab25bb0",
+  "changed": {
+    "night/SESSION.md": "0fa45811e9f3cbb223938bef36a0ccbd09668f66a5234c3a93ae0d55b5a298d7",
+    "night/district.js": "645959fb30a68be5c3256fb79f846f32f00d5e3cc95d70cab6c0faf4ef40e996",
+    "qa-r13/edges.js": "b43665f175256aa32dfe70a67ef2195557e82a7d635ad84f4659a094eb6c768a",
+    "qa-r13/test.py": "25d39b3bfdd904b96b3bda6a0dcbec1c6669ad186744c66ce2a655ce3c7e06f0"
+  }
+}
