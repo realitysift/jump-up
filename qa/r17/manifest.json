@@ -1,0 +1,45 @@
+{
+  "game_branch": "qa/ju-day-r17-hold",
+  "game_commit": "ce29bda93f7821b75f4e68cefa00d1e0c6dc65ee",
+  "parent": "33771b65c20c43e4bf59f4218c27ac5e1417dc6b",
+  "base_sha256": "4a5429e93a317a76657f5f7ad1ae4db2416953bffe2dcf5b2ceaa9687dc6f022",
+  "base_manifest_sha256": "a4b6a14684b10b5cd59531ee4e95733644dc71c0b44e77c4364330c45c27588e",
+  "chain": [
+    {
+      "path": "r13/R13.delta.bundle",
+      "sha256": "09f5ed0e65dd0b674e26061fa7e71978eedf0abbc5248d1011624903065ac672",
+      "game": "418a5f6f18e4a2e6aa141e3b47b779474a75f652",
+      "branch": "qa/ju-day-r13-district",
+      "bundle": "1040589bf1dcd1d1410311a47753f61900c8b17463ca391ffb231b7b2933fca8"
+    },
+    {
+      "path": "r14/R14.delta.bundle",
+      "sha256": "ae60fc9effda8e2f3529613b0be6ba8cb339119c5da43c024366d35013df92ab",
+      "game": "5f9d7909293120d44d0b1bf379d03aa4329fd562",
+      "branch": "qa/ju-day-r14-roam",
+      "bundle": "da489ebce227030ca87970783118d986393de0f96ee447cfd7ef0a6ee0c79a38"
+    },
+    {
+      "path": "r15/R15.delta.bundle",
+      "sha256": "b75bd11c6a5971f35a8c299600be2208aa7329b6c39f28a17f98c1e056c25c07",
+      "game": "d9ef811cb46e0abb34c0319e04c9dc33d24e3c9d",
+      "branch": "qa/ju-day-r15-career",
+      "bundle": "1d2910be73b7f6ab29bb95332612aa2a79f9eb94e7b1b62bed26002ae96aed2a"
+    },
+    {
+      "path": "r16/R16.delta.bundle",
+      "sha256": "691a68c2cf5b8c9e82a87306313f5e9ff6a743212879f50432ac86710abb0849",
+      "game": "33771b65c20c43e4bf59f4218c27ac5e1417dc6b",
+      "branch": "qa/ju-day-r16-lesson",
+      "bundle": "500e761fa78bd7938f6aca48d3d936980739aab0041b3a08f6cc79c7fd710366"
+    }
+  ],
+  "delta_sha256": "27930941982c1da7d6e71e96d228273c2e33a8d020601a2675af8d3d376bff3a",
+  "bundle_sha256": "047d6f4ccc7e8d6baa8f36db389d464617accad9df09e0a93123548329f0c300",
+  "html_sha256": "9b9b28df51ed02e4c4a0ed6c6319616c15ed1b4d99572a8b297faf1ea6cc5202",
+  "changed": {
+    "night/SESSION.md": "12d3178d21c3d07cafa549612931b95aaecb9b4a5de028ae5d4695c2f9a1c169",
+    "night/lesson.js": "f9b0357b2e491e57e415005176d9a8c4a8f726d2e4b87aebf3fe8923e53094eb",
+    "qa-r17/hold.py": "97955887f860cd2c08ca7730777deefc9e9ae2532bb8eedd541166b223e66602"
+  }
+}
